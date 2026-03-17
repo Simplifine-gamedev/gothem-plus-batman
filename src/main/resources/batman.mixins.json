@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.batman.mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerEntityRendererMixin",
+    "BipedEntityModelMixin",
+    "PlayerEntityModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "batman:block/bat_signal"
+    },
+    "active=true": {
+      "model": "batman:block/bat_signal_active"
+    }
+  }
+}

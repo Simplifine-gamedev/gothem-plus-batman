@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "batman",
+  "version": "${version}",
+  "name": "Batman Mod",
+  "description": "Adds Batman entity with animated cape",
+  "authors": ["User"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/batman/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.batman.mod.BatmanMod"],
+    "client": ["com.batman.mod.BatmanModClient"]
+  },
+  "mixins": ["batman.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

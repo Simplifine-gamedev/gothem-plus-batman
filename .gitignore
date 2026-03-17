@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+build/
+gradle-8.*/
+gradle-*.zip
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Minecraft
+run/

@@ -1,0 +1,7 @@
+{
+  "type": "batman:gotham",
+  "generator": {
+    "type": "batman:gotham",
+    "biome": "minecraft:plains"
+  }
+}

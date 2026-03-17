@@ -1,0 +1,9 @@
+{
+  "item.batman.grappling_gun": "Grappling Gun",
+  "item.batman.bat_signal": "Bat Signal Projector",
+  "block.batman.bat_signal": "Bat Signal Projector",
+  "entity.batman.batman": "Batman",
+  "entity.batman.grappling_hook": "Grappling Hook",
+  "key.batman.toggle_crime_arrow": "Toggle Crime Arrow",
+  "category.batman": "Batman Mod"
+}
